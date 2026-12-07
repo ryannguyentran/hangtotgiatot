@@ -384,14 +384,19 @@
   {
    "aff_link": "https://s.shopee.vn/4qFNZcL31n",
    "category": "nha-bep",
-   "description": "Dao bếp thép cao cấp bén ngọt, cầm chắc tay và chống gỉ sét.",
+   "description": "Dao bếp KATANA Basic Chef KATA402 lưỡi thép không gỉ 180mm, chuyên thái thịt cá rau củ, cán đúc 3 đinh tán cầm chắc tay. Lưu ý: lưỡi mỏng chuyên thái — không dùng chặt xương hay băm đồ đông lạnh cứng; cần mài định kỳ và lau khô sau khi rửa.",
    "image": "img/daobepkatana.jpg",
-   "name": "Dao bếp KATANA cao cấp",
-   "posted": "Có trong catalog chọn lọc trên storefront của Hàng Tốt Giá Tốt",
-   "price": null,
-   "price_note": "Giá tham khảo — xem giá hiện tại trên Shopee.",
-   "price_verified": false,
-   "slug": "dao-bep-katana"
+   "name": "Dao bếp KATANA Basic Chef KATA402 (180mm)",
+   "posted": "Đăng Page Facebook 07/12/2026 (đăng bù)",
+   "price": 206400,
+   "price_note": "Giá đăng theo trần voucher 20% đợt 12.12 (giá gốc 258.000đ) — giá app Shopee sau mã đo sáng 07/12/2026: 135.000đ; giá và mã có thể thay đổi theo tài khoản và khi hết đợt sale.",
+   "price_verified": true,
+   "slug": "dao-bep-katana",
+   "price_checked": "2026-12-07",
+   "images": [
+    "dao-bep-katana-x2.jpg",
+    "dao-bep-katana-x3.jpg"
+   ]
   },
   {
    "aff_link": "https://s.shopee.vn/3LQZmvOf3K",
@@ -2321,10 +2326,10 @@
     "may-say-toc-sunhouse-shd2306-x3.jpg"
    ],
    "name": "Máy sấy tóc Sunhouse SHD2306 1200W",
-   "posted": "Đăng Facebook 23/11/2026",
-   "price": 209000,
-   "price_checked": "2026-11-23",
-   "price_note": "Giá sau voucher XTRA (gốc thẻ 350.000đ, -40%) — kiểm chứng trong app Shopee ngày 23/11/2026; mã theo tài khoản, giá và mã có thể thay đổi theo đợt sale.",
+   "posted": "Đăng Facebook 23/11/2026, đăng lại 07/12/2026",
+   "price": 252000,
+   "price_checked": "2026-12-07",
+   "price_note": "Giá đăng theo trần voucher 20% đợt 12.12 (giá gốc 315.000đ) — giá app Shopee sau mã đo sáng 07/12/2026: 227.610đ mua thường, 224.000đ qua livestream; giá và mã có thể thay đổi theo tài khoản và khi hết đợt sale.",
    "price_verified": true,
    "slug": "may-say-toc-sunhouse-shd2306"
   },
