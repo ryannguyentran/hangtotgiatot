@@ -3611,10 +3611,10 @@
       "name": "Combo 4 món hệ móc treo thanh trượt may đo Minio Green + VF2",
       "posted": "Thêm vào web 14/12/2026 theo link anh gửi; Đăng Page Facebook 17/12/2026 (khung sáng)",
       "price": 360000,
+      "price_checked": "2026-12-17",
       "price_note": "Giá kiểm chứng trong app Shopee đã đăng nhập đêm 17/12/2026 (4,6/5, 69 đã bán); giá/mã có thể thay đổi theo thời điểm và tài khoản.",
       "price_verified": true,
-      "slug": "combo-moc-treo-thanh-truot-minio-vf2",
-      "price_checked": "2026-12-17"
+      "slug": "combo-moc-treo-thanh-truot-minio-vf2"
     },
     {
       "aff_link": "https://s.shopee.vn/qloRangHc",
@@ -3629,10 +3629,10 @@
       "name": "Ngăn đựng đồ nhỏ gọn cho xe Minio Green, VF2",
       "posted": "Đăng Facebook 16/12/2026 khung tối",
       "price": 240000,
+      "price_checked": "2026-12-16",
       "price_note": "Giá kiểm chứng trong app Shopee đã đăng nhập đêm 16/12/2026 (4,8/5, 229 đã bán); giá/mã có thể thay đổi theo thời điểm và tài khoản.",
       "price_verified": true,
-      "slug": "ngan-dung-do-minio-vf2",
-      "price_checked": "2026-12-16"
+      "slug": "ngan-dung-do-minio-vf2"
     },
     {
       "aff_link": "https://s.shopee.vn/9AQwN0BL6q",
@@ -3768,6 +3768,19 @@
       "price_verified": false,
       "slug": "loa-sony-srs-xb100",
       "youtube": "https://www.youtube.com/shorts/CKFCi1mUQmA"
+    },
+    {
+      "aff_link": "https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1692234819%2F54957014347&affiliate_id=17374300035&sub_id=shopeevideo----",
+      "category": "dien-tu",
+      "description": "Loa Bluetooth Xiaomi Sound Outdoor 30W — công suất 30W (loa trầm 20W + loa 10W), bass chắc, tiếng vang khỏe ngoài trời; chống bụi, chống nước chuẩn IP67; pin nghe tới 12 giờ ở mức âm lượng vừa, sạc nhanh qua cổng Type-C; Bluetooth 5.4, ghép 2 loa thành stereo, kết nối thêm nhiều loa cùng lúc; thân nhỏ gọn khoảng 597g, có dây đeo cao su chống thất lạc. Lưu ý thật: pin 12 giờ là mức công bố ở âm lượng 50%, mở tối đa sẽ hao nhanh hơn; IP67 chỉ chống ngâm nước giới hạn trong điều kiện kiểm tra, không phải loa lặn chuyên nghiệp, phải đóng kín nắp cổng sạc. Loa trong clip màu Đen viền Cam — cùng model Sound Outdoor (MDZ-38-DB) với các màu khác, kiểm màu còn hàng trong app trước khi mua. Sản phẩm đã lên clip review trên Facebook của Hàng Tốt Giá Tốt; Shopee Video chờ box Note8 đăng trong ngày.",
+      "image": "img/loa-xiaomi-sound-outdoor-30w.jpg",
+      "name": "Loa Bluetooth Xiaomi Sound Outdoor 30W",
+      "posted": "Đăng clip Facebook 10:00 17/12/2026; Shopee Video chờ box Note8 đăng trong ngày",
+      "price": null,
+      "price_note": "Giá tham khảo — chưa kiểm chứng bằng app Shopee; mở Shopee để xem giá ưu đãi hiện tại.",
+      "price_verified": false,
+      "slug": "loa-xiaomi-sound-outdoor-30w",
+      "youtube": "https://www.youtube.com/shorts/X3g6Zlbp3g4"
     }
   ],
   "site": {
