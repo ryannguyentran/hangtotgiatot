@@ -1493,10 +1493,10 @@
       "name": "Máy xay cầm tay Braun MQ5200CN",
       "posted": "Đăng Page Facebook 18/11/2026; Shopee Video chờ phiên đêm; Đăng Page Facebook 17/12/2026 (khung trưa)",
       "price": 1141560,
+      "price_checked": "2026-12-17",
       "price_note": "Giá kiểm chứng trong app Shopee đã đăng nhập đêm 17/12/2026 (Braun Official Mall, thẻ -29%, 4,9/5, 3k+ đã bán); giá/mã có thể thay đổi.",
       "price_verified": true,
-      "slug": "may-xay-cam-tay-braun-mq5200",
-      "price_checked": "2026-12-17"
+      "slug": "may-xay-cam-tay-braun-mq5200"
     },
     {
       "aff_link": "https://s.shopee.vn/6VPKf1mdMa",
@@ -3793,7 +3793,8 @@
       "price": null,
       "price_note": "Giá tham khảo — chưa kiểm chứng bằng app Shopee; mở Shopee để xem giá ưu đãi hiện tại.",
       "price_verified": false,
-      "slug": "camera-imou-ranger-rc-3mp"
+      "slug": "camera-imou-ranger-rc-3mp",
+      "youtube": "https://www.youtube.com/shorts/0QAoaFc1wcM"
     }
   ],
   "site": {
