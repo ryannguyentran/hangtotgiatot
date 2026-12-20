@@ -3944,10 +3944,10 @@
       "name": "Ốp lưng ghế sau VinFast VF2 Huvi chính hãng chuẩn form chống trầy xước",
       "posted": "Anh gửi link 19/12/2026; Đăng Page Facebook khung sáng 20/12/2026",
       "price": 680000,
+      "price_checked": "2026-12-20",
       "price_note": "Giá 680.000đ, thẻ -20% trong app (gốc 850.000đ), kiểm chứng trong app Shopee đã đăng nhập đêm 20/12/2026; giá/mã có thể thay đổi theo thời điểm và tài khoản.",
       "price_verified": true,
-      "slug": "op-lung-ghe-sau-vinfast-vf2-huvi",
-      "price_checked": "2026-12-20"
+      "slug": "op-lung-ghe-sau-vinfast-vf2-huvi"
     },
     {
       "aff_link": "https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1331460192%2F44959619213&affiliate_id=17374300035&sub_id=shopeevideo----",
@@ -3961,6 +3961,19 @@
       "price_verified": false,
       "slug": "ban-ui-hoi-nuoc-dung-philips-ste1020",
       "youtube": "https://www.youtube.com/shorts/9YvFIloEg9w"
+    },
+    {
+      "aff_link": "https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F93963889%2F28279129521&affiliate_id=17374300035&sub_id=shopeevideo----",
+      "category": "dien-tu",
+      "description": "Vòng đeo tay thông minh Huawei Band 10 khung hợp kim nhôm — màn hình AMOLED 1,47 inch 194×368, 282 PPI hiển thị sắc nét; khung hợp kim nhôm mỏng 8,99mm, nhẹ khoảng 15g, đeo cả ngày lẫn khi ngủ đều thoải mái; phân tích giấc ngủ chuyên nghiệp với chỉ số HRV, theo dõi nhịp tim và SpO2; pin tối đa 14 ngày (dùng thường khoảng 8 ngày, bật AOD khoảng 3 ngày), sạc nhanh 45 phút đầy, 5 phút sạc dùng khoảng 2 ngày; 100 chế độ luyện tập, kháng nước 5ATM, tương thích Android và iOS. Lưu ý thật: Band 10 không có GPS độc lập nên chạy bộ muốn vẽ bản đồ phải mang theo điện thoại; không nghe gọi trực tiếp trên vòng; chỉ số HRV giấc ngủ cần đeo liên tục ít nhất 7 ngày mới cá nhân hoá chính xác; đây là thiết bị theo dõi sức khoẻ, không thay thế thiết bị y tế. Máy trong clip dây xanh lá (bản khung hợp kim nhôm) — kiểm màu còn hàng trong app trước khi mua. Sản phẩm đã lên clip review trên Facebook của Hàng Tốt Giá Tốt; Shopee Video chờ box Note8 đăng trong ngày.",
+      "image": "img/vong-deo-tay-huawei-band-10.jpg",
+      "name": "Vòng đeo tay thông minh Huawei Band 10 khung hợp kim nhôm",
+      "posted": "Đăng clip Facebook 10:00 20/12/2026; Shopee Video chờ box Note8 đăng trong ngày",
+      "price": null,
+      "price_note": "Giá tham khảo — chưa kiểm chứng bằng app Shopee; mở Shopee để xem giá ưu đãi hiện tại.",
+      "price_verified": false,
+      "slug": "vong-deo-tay-huawei-band-10",
+      "youtube": "https://www.youtube.com/shorts/4inzY9s7A0U"
     }
   ],
   "site": {
